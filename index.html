@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ol-star</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+  	<ol-rating label="base" id="ol_rating"></ol-rating>
+   	<script>
+    	ol_rating.addEventListener('change', (event) => {
+				console.log('Change:', event);
+			});
+     	ol_rating.addEventListener('ol-hover', (event) => {
+      	console.log('Hover:', event);
+      });
+    </script>
+    <ol-star-rating label="ol-star-rating" id="ol_star_rating"></ol-star-rating>
+  </body>
+</html>
